@@ -1,0 +1,48 @@
+========================================================================
+    GUIA RÁPIDO: ROBÔ TIKTOK AUTOMÁTICO NO SEU COMPUTADOR
+    Canal: @pamelamachado35 | Nicho: Mistério & Curiosidades
+========================================================================
+
+Parabéns! Rodando direto no seu PC, você tem IP brasileiro residencial,
+sem bloqueios de segurança do TikTok e com 100% de estabilidade.
+
+------------------------------------------------------------------------
+PASSO 1: INSTALAR (FAZER APENAS UMA VEZ)
+------------------------------------------------------------------------
+1. Dê 2 cliques no arquivo:
+   👉 1_INSTALAR_TUDO.bat
+
+Ele vai instalar o Playwright e o navegador automaticamente.
+(Se você ainda não tiver o Python instalado, baixe em python.org e marque
+a caixinha "Add Python to PATH" durante a instalação).
+
+------------------------------------------------------------------------
+PASSO 2: CONECTAR SEU TIKTOK (FAZER APENAS UMA VEZ)
+------------------------------------------------------------------------
+1. Dê 2 cliques no arquivo:
+   👉 2_CONECTAR_CONTA.bat
+
+2. Uma janela do navegador vai se abrir na tela.
+3. Faça login na sua conta do TikTok normalmente.
+4. Quando estiver logada, volte na janelinha preta e aperte ENTER.
+5. PRONTO! Sua conta fica salva para sempre na pasta "perfil_tiktok".
+   Você NUNCA MAIS precisará digitar senha ou escanear QR Code!
+
+------------------------------------------------------------------------
+PASSO 3: PUBLICAR O VÍDEO NO TIKTOK COM 1 CLIQUE
+------------------------------------------------------------------------
+1. Dê 2 cliques no arquivo:
+   👉 3_PUBLICAR_VIDEO_1.bat
+
+O robô vai:
+- Abrir a Central de Criadores do TikTok
+- Carregar o vídeo 1 (O Mistério das Ilhas Flannan)
+- Escrever o título, chamada de mistério e hashtags virais
+- Clicar em Publicar para você!
+
+------------------------------------------------------------------------
+CRIAR NOVOS VÍDEOS:
+------------------------------------------------------------------------
+- Dê 2 cliques em 👉 ABRIR_ESTUDIO_VIDEOS.bat para abrir o gerador
+  com a sua logo neon e a biblioteca dos 20 roteiros prontos!
+========================================================================
