@@ -12,18 +12,16 @@
 <body>
   <header class="app-header">
     <div class="brand">
-      <div class="brand-badge">
-        <div class="brand-badge-inner">🎬</div>
-      </div>
+      <img src="logo-sedector.png" alt="Sedector Logo" class="brand-logo-img" style="width:44px; height:44px; border-radius:50%; box-shadow:0 0 12px rgba(212,175,55,0.45); border:2px solid #d4af37; object-fit:cover;" />
       <div>
-        <h1>TikTok Auto-Video Studio <span class="brand-pill">9:16 • 1080×1920</span></h1>
-        <div class="brand-sub">Cole seu roteiro e gere vídeos verticais prontos com voz, legendas dinâmicas, fundos e logo fixa</div>
+        <h1>SEDECTOR Studio <span class="brand-pill" style="border-color:rgba(212,175,55,0.4); color:#facc15;">Histórias & Fatos • 9:16 HD</span></h1>
+        <div class="brand-sub">Gerador Automático de Vídeos TikTok • Cenas Cinematográficas, Voz Neural & Legendas Dinâmicas</div>
       </div>
     </div>
 
     <div class="header-status">
-      <button class="btn btn-sm" id="copy-online-link-btn" style="display:none; border-color:rgba(34,197,94,0.45); color:#4ade80;" title="Copiar link online atual">
-        <span class="dot-green"></span> Copiar Link Online
+      <button class="btn btn-sm" id="open-tips-btn" style="border-color:#d4af37; color:#facc15; font-weight:700; background:rgba(212,175,55,0.1);" title="Ver melhores horários e hashtags para bombar">
+        🚀 Dicas & Hashtags TikTok
       </button>
       <div class="storage-badge" id="storage-status">
         <span class="dot-green"></span>
@@ -533,11 +531,16 @@
         <div class="script-card">
           <div class="card-head">
             <div>
-              <div class="card-title" style="font-size:0.92rem;">✍️ Roteiro do Vídeo</div>
-              <p class="card-sub">Cole seu texto completo abaixo. O vídeo durará exatamente até a última palavra terminar.</p>
+              <div class="card-title" style="font-size:0.92rem; display:flex; align-items:center; gap:8px;">
+                <span>✍️ Roteiro do Vídeo</span>
+                <span style="background:rgba(212,175,55,0.18); color:#facc15; font-size:0.72rem; padding:2px 8px; border-radius:6px; border:1px solid rgba(212,175,55,0.35); font-weight:700;">20 Histórias Prontas</span>
+              </div>
+              <p class="card-sub">Escolha uma história do SEDECTOR abaixo ou cole seu próprio texto para gerar o vídeo vertical.</p>
             </div>
-            <div style="display:flex; gap:6px;">
-              <button class="btn btn-sm" id="sample-script-btn">📋 Exemplo</button>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn btn-sm btn-primary" id="open-library-modal-btn" title="Abrir lista das 20 histórias prontas">📚 20 Roteiros</button>
+              <button class="btn btn-sm" id="random-script-btn" title="Sortear um roteiro aleatório">🎲 Sortear</button>
+              <button class="btn btn-sm" id="load-all-batch-btn" title="Carregar todos os 20 roteiros para geração em lote">📦 Lote Completo</button>
               <button class="btn btn-sm" id="clear-script-btn">Limpar</button>
             </div>
           </div>
@@ -708,10 +711,63 @@
     </div>
   </div>
 
+  <!-- Modal Biblioteca de Roteiros SEDECTOR -->
+  <div class="modal-backdrop" id="sedector-library-modal" style="display:none;">
+    <div class="modal-card" style="max-width:680px; max-height:85vh; display:flex; flex-direction:column;">
+      <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px;">
+        <div>
+          <div class="card-title" style="font-size:1.1rem; color:#facc15;">📚 Biblioteca de Roteiros Virais SEDECTOR</div>
+          <p class="card-sub">20 histórias fascinantes prontas com ganchos de alta retenção para bombar no TikTok.</p>
+        </div>
+        <button class="btn btn-sm" id="close-library-modal-btn">✕ Fechar</button>
+      </div>
+
+      <div style="padding:10px 0;">
+        <input type="text" id="library-search-input" placeholder="🔍 Pesquisar história (ex: Farol, Bloop, Manuscrito, Ilha...)" class="script-textarea" style="height:42px; min-height:42px; padding:8px 12px; font-size:0.85rem;" />
+      </div>
+
+      <div id="library-items-container" style="flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:8px; padding-right:4px;"></div>
+    </div>
+  </div>
+
+  <!-- Modal Dicas e Estratégia TikTok -->
+  <div class="modal-backdrop" id="tiktok-tips-modal" style="display:none;">
+    <div class="modal-card" style="max-width:620px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px;">
+        <div class="card-title" style="font-size:1.1rem; color:#25f4ee;">🚀 Estratégia de Sucesso no TikTok — SEDECTOR</div>
+        <button class="btn btn-sm" id="close-tips-modal-btn">✕ Fechar</button>
+      </div>
+
+      <div style="margin-top:14px; font-size:0.84rem; line-height:1.5; color:var(--text-secondary); display:flex; flex-direction:column; gap:12px;">
+        <div style="background:rgba(212,175,55,0.1); border-left:3px solid #facc15; padding:10px 12px; border-radius:6px;">
+          <strong style="color:#facc15;">🎯 Segredo da Retenção (0 a 3 segundos):</strong>
+          <p style="margin-top:4px;">O algoritmo do TikTok decide viralizar um vídeo se os primeiros 3 segundos prenderem a atenção. Nossos roteiros já começam direto com o mistério impactante sem enrolação!</p>
+        </div>
+
+        <div style="background:rgba(37,244,238,0.1); border-left:3px solid #25f4ee; padding:10px 12px; border-radius:6px;">
+          <strong style="color:#25f4ee;">⏰ Melhores Horários para Postar (Horário de Brasília):</strong>
+          <p style="margin-top:4px;">• <strong>Almoço:</strong> 11h30 às 13h00<br>• <strong>Final da Tarde:</strong> 17h30 às 19h30<br>• <strong>Pico Noturno:</strong> 20h30 às 22h30 (melhor horário para histórias e mistérios)</p>
+        </div>
+
+        <div style="background:rgba(254,44,85,0.1); border-left:3px solid #fe2c55; padding:10px 12px; border-radius:6px;">
+          <strong style="color:#fe2c55;">#️⃣ Hashtags Recomendadas para Copiar:</strong>
+          <p style="margin-top:4px; font-family:monospace; background:rgba(0,0,0,0.3); padding:8px 10px; border-radius:4px; color:#fff;" id="hashtags-copy-box">#sedector #historias #curiosidades #misterios #fatosreais #vocesabia #fatosdesconhecidos #terror</p>
+          <button class="btn btn-sm" id="copy-hashtags-btn" style="margin-top:6px; border-color:#fe2c55; color:#fe2c55;">📋 Copiar Hashtags</button>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.05); padding:10px 12px; border-radius:6px;">
+          <strong style="color:#fff;">📲 Como Postar com Alta Qualidade no TikTok:</strong>
+          <p style="margin-top:4px;">1. Escolha uma história e clique em <strong>Montar Vídeo</strong>.<br>2. Clique em <strong>Gerar e Baixar Vídeo</strong>.<br>3. Abra o app do TikTok no celular ou acesse <a href="https://www.tiktok.com/creator-center/upload" target="_blank" style="color:var(--tiktok-cyan); font-weight:700;">tiktok.com/creator-center/upload</a> no PC.<br>4. Adicione uma música de suspense em alta em volume baixo (10% a 15%) de fundo.<br>5. Cole as hashtags e publique!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
   <script src="db.js"></script>
+  <script src="scripts-library.js"></script>
   <script src="tts.js"></script>
   <script src="music.js"></script>
   <script src="sfx.js"></script>
@@ -720,5 +776,6 @@
   <script src="ai-scenes.js"></script>
   <script src="renderer.js"></script>
   <script src="app.js"></script>
+  <script src="sedector-ui.js"></script>
 </body>
 </html>

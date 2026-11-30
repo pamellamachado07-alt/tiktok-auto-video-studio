@@ -1803,7 +1803,9 @@
     try {
       let blob = null;
       try {
-        let res = await fetch('./logo-default.png', { cache: 'no-store' });
+        let res = await fetch('./logo-sedector.png', { cache: 'no-store' });
+        if (!res.ok) res = await fetch('./logo-default.png', { cache: 'no-store' });
+        if (!res.ok) res = await fetch('http://localhost:3000/logo-sedector.png');
         if (!res.ok) res = await fetch('http://localhost:3000/logo-default.png');
         if (res.ok) blob = await res.blob();
       } catch {}

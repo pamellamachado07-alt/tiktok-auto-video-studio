@@ -1100,3 +1100,24 @@ input[type="range"] {
     border-bottom: 1px solid var(--border);
   }
 }
+
+/* Sedector Brand & Library Theme */
+.btn-gold {
+  border: 1px solid #d4af37 !important;
+  color: #facc15 !important;
+  background: rgba(212, 175, 55, 0.12) !important;
+  transition: all 0.2s ease !important;
+}
+.btn-gold:hover {
+  background: rgba(212, 175, 55, 0.24) !important;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.3) !important;
+  transform: translateY(-1px);
+}
+.brand-logo-img {
+  animation: pulse-gold 4s infinite ease-in-out;
+}
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 10px rgba(212, 175, 55, 0.35); }
+  50% { box-shadow: 0 0 18px rgba(212, 175, 55, 0.65); }
+}
+
