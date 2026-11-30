@@ -1,6 +1,6 @@
 /**
- * SEDECTOR Studio — Histórias e Fatos UI Enhancements
- * Gerencia a biblioteca dos 20 roteiros prontos, modais de dicas e branding Sedector.
+ * Studio Library & TikTok Viral Enhancements
+ * Gerencia a biblioteca dos 20 roteiros prontos, modais de dicas e branding customizável.
  */
 (function() {
   function $(id) {
@@ -12,8 +12,8 @@
     if (toast) {
       toast.textContent = msg;
       toast.classList.add('show');
-      clearTimeout(window.__sedectorToastTimer);
-      window.__sedectorToastTimer = setTimeout(() => toast.classList.remove('show'), 3500);
+      clearTimeout(window.__studioToastTimer);
+      window.__studioToastTimer = setTimeout(() => toast.classList.remove('show'), 3500);
     }
   }
 
@@ -23,14 +23,14 @@
     scriptInput.value = text;
     scriptInput.dispatchEvent(new Event('input', { bubbles: true }));
     scriptInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    showToast(`História carregada: "${title || 'História Sedector'}"! Clique em "Montar Vídeo".`);
+    showToast(`História carregada: "${title || 'História'}"! Clique em "Montar Vídeo".`);
   }
 
-  function initSedectorUI() {
-    const scripts = window.SEDECTOR_SCRIPTS || [];
+  function initStudioLibraryUI() {
+    const scripts = window.VIRAL_SCRIPTS || [];
 
     // Modal Biblioteca
-    const libraryModal = $('sedector-library-modal');
+    const libraryModal = $('library-modal');
     const openLibBtn = $('open-library-modal-btn');
     const closeLibBtn = $('close-library-modal-btn');
     const searchInput = $('library-search-input');
@@ -55,15 +55,15 @@
         card.style.cssText = 'background:rgba(255,255,255,0.04); border:1px solid var(--border); border-radius:10px; padding:12px 14px; cursor:pointer; transition:all 0.2s ease;';
         card.innerHTML = `
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <strong style="color:#facc15; font-size:0.92rem;">#${item.id} • ${item.title}</strong>
+            <strong style="color:var(--tiktok-cyan); font-size:0.92rem;">#${item.id} • ${item.title}</strong>
             <button class="btn btn-sm btn-primary" style="padding:4px 10px; font-size:0.75rem;">Usar Esta</button>
           </div>
           <p style="font-size:0.78rem; color:var(--text-secondary); margin:0; line-height:1.4;">${item.summary}</p>
         `;
 
         card.addEventListener('mouseenter', () => {
-          card.style.borderColor = '#d4af37';
-          card.style.background = 'rgba(212,175,55,0.08)';
+          card.style.borderColor = 'var(--tiktok-cyan)';
+          card.style.background = 'rgba(37,244,238,0.08)';
         });
         card.addEventListener('mouseleave', () => {
           card.style.borderColor = 'var(--border)';
@@ -143,7 +143,7 @@
 
     if (copyHashtagsBtn) {
       copyHashtagsBtn.addEventListener('click', () => {
-        const text = $('hashtags-copy-box')?.innerText || '#sedector #curiosidades #misterios';
+        const text = $('hashtags-copy-box')?.innerText || '#historias #curiosidades #misterios #fatosreais';
         navigator.clipboard.writeText(text).then(() => {
           showToast('Hashtags copiadas para a área de transferência!');
         }).catch(() => {
@@ -162,8 +162,8 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initSedectorUI);
+    document.addEventListener('DOMContentLoaded', initStudioLibraryUI);
   } else {
-    initSedectorUI();
+    initStudioLibraryUI();
   }
 })();

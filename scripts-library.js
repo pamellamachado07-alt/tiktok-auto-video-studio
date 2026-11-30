@@ -1,4 +1,4 @@
-window.SEDECTOR_SCRIPTS = [
+window.VIRAL_SCRIPTS = [
   {
     "id": 1,
     "title": "O Mistério do Farol das Ilhas Flannan",

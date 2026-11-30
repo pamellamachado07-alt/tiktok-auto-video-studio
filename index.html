@@ -12,9 +12,9 @@
 <body>
   <header class="app-header">
     <div class="brand">
-      <img src="logo-sedector.png" alt="Sedector Logo" class="brand-logo-img" style="width:44px; height:44px; border-radius:50%; box-shadow:0 0 12px rgba(212,175,55,0.45); border:2px solid #d4af37; object-fit:cover;" />
+      <img src="logo-default.png" alt="Logo" class="brand-logo-img" style="width:44px; height:44px; border-radius:50%; box-shadow:0 0 12px rgba(212,175,55,0.45); border:2px solid #d4af37; object-fit:cover;" />
       <div>
-        <h1>SEDECTOR Studio <span class="brand-pill" style="border-color:rgba(212,175,55,0.4); color:#facc15;">Histórias & Fatos • 9:16 HD</span></h1>
+        <h1>TikTok Video Studio <span class="brand-pill">9:16 • 1080×1920</span></h1>
         <div class="brand-sub">Gerador Automático de Vídeos TikTok • Cenas Cinematográficas, Voz Neural & Legendas Dinâmicas</div>
       </div>
     </div>
@@ -535,7 +535,7 @@
                 <span>✍️ Roteiro do Vídeo</span>
                 <span style="background:rgba(212,175,55,0.18); color:#facc15; font-size:0.72rem; padding:2px 8px; border-radius:6px; border:1px solid rgba(212,175,55,0.35); font-weight:700;">20 Histórias Prontas</span>
               </div>
-              <p class="card-sub">Escolha uma história do SEDECTOR abaixo ou cole seu próprio texto para gerar o vídeo vertical.</p>
+              <p class="card-sub">Escolha uma história da biblioteca pronta abaixo ou cole seu próprio texto para gerar o vídeo vertical.</p>
             </div>
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
               <button class="btn btn-sm btn-primary" id="open-library-modal-btn" title="Abrir lista das 20 histórias prontas">📚 20 Roteiros</button>
@@ -711,12 +711,12 @@
     </div>
   </div>
 
-  <!-- Modal Biblioteca de Roteiros SEDECTOR -->
-  <div class="modal-backdrop" id="sedector-library-modal" style="display:none;">
+  <!-- Modal Biblioteca de Roteiros  -->
+  <div class="modal-backdrop" id="library-modal" style="display:none;">
     <div class="modal-card" style="max-width:680px; max-height:85vh; display:flex; flex-direction:column;">
       <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px;">
         <div>
-          <div class="card-title" style="font-size:1.1rem; color:#facc15;">📚 Biblioteca de Roteiros Virais SEDECTOR</div>
+          <div class="card-title" style="font-size:1.1rem; color:#facc15;">📚 Biblioteca de Histórias & Roteiros Virais</div>
           <p class="card-sub">20 histórias fascinantes prontas com ganchos de alta retenção para bombar no TikTok.</p>
         </div>
         <button class="btn btn-sm" id="close-library-modal-btn">✕ Fechar</button>
@@ -734,7 +734,7 @@
   <div class="modal-backdrop" id="tiktok-tips-modal" style="display:none;">
     <div class="modal-card" style="max-width:620px;">
       <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px;">
-        <div class="card-title" style="font-size:1.1rem; color:#25f4ee;">🚀 Estratégia de Sucesso no TikTok — SEDECTOR</div>
+        <div class="card-title" style="font-size:1.1rem; color:#25f4ee;">🚀 Estratégia de Sucesso no TikTok</div>
         <button class="btn btn-sm" id="close-tips-modal-btn">✕ Fechar</button>
       </div>
 
@@ -751,7 +751,7 @@
 
         <div style="background:rgba(254,44,85,0.1); border-left:3px solid #fe2c55; padding:10px 12px; border-radius:6px;">
           <strong style="color:#fe2c55;">#️⃣ Hashtags Recomendadas para Copiar:</strong>
-          <p style="margin-top:4px; font-family:monospace; background:rgba(0,0,0,0.3); padding:8px 10px; border-radius:4px; color:#fff;" id="hashtags-copy-box">#sedector #historias #curiosidades #misterios #fatosreais #vocesabia #fatosdesconhecidos #terror</p>
+          <p style="margin-top:4px; font-family:monospace; background:rgba(0,0,0,0.3); padding:8px 10px; border-radius:4px; color:#fff;" id="hashtags-copy-box">#historias #curiosidades #misterios #fatosreais #vocesabia #fatosdesconhecidos #terror</p>
           <button class="btn btn-sm" id="copy-hashtags-btn" style="margin-top:6px; border-color:#fe2c55; color:#fe2c55;">📋 Copiar Hashtags</button>
         </div>
 
@@ -776,6 +776,6 @@
   <script src="ai-scenes.js"></script>
   <script src="renderer.js"></script>
   <script src="app.js"></script>
-  <script src="sedector-ui.js"></script>
+  <script src="library-ui.js"></script>
 </body>
 </html>

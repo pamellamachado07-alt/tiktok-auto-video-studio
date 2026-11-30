@@ -1803,9 +1803,9 @@
     try {
       let blob = null;
       try {
-        let res = await fetch('./logo-sedector.png', { cache: 'no-store' });
+        let res = await fetch('./logo-default.png', { cache: 'no-store' });
         if (!res.ok) res = await fetch('./logo-default.png', { cache: 'no-store' });
-        if (!res.ok) res = await fetch('http://localhost:3000/logo-sedector.png');
+        if (!res.ok) res = await fetch('http://localhost:3000/logo-default.png');
         if (!res.ok) res = await fetch('http://localhost:3000/logo-default.png');
         if (res.ok) blob = await res.blob();
       } catch {}
@@ -2414,7 +2414,7 @@
       showToast('Aviso: armazenamento local indisponível neste modo.');
     }
 
-    // Pré-carrega automaticamente a logo oficial do canal Sedector se não houver logo salva
+    // Pré-carrega automaticamente a logo oficial do canal Canal se não houver logo salva
     if (!logoRecord && !prefs.logoUserRemoved) {
       await loadDefaultChannelLogo(false);
     }
