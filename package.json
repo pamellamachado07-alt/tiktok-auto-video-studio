@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-auto-video-studio",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "dependencies": {
+    "@andresaya/edge-tts": "latest"
+  }
+}
