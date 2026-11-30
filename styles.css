@@ -1114,10 +1114,15 @@ input[type="range"] {
   transform: translateY(-1px);
 }
 .brand-logo-img {
-  animation: pulse-gold 4s infinite ease-in-out;
+  animation: pulse-neon 3.5s infinite ease-in-out;
 }
-@keyframes pulse-gold {
-  0%, 100% { box-shadow: 0 0 10px rgba(212, 175, 55, 0.35); }
-  50% { box-shadow: 0 0 18px rgba(212, 175, 55, 0.65); }
+@keyframes pulse-neon {
+  0%, 100% {
+    box-shadow: 0 0 14px rgba(37, 244, 238, 0.45), 0 0 22px rgba(168, 85, 247, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(37, 244, 238, 0.75), 0 0 35px rgba(168, 85, 247, 0.55);
+  }
 }
+
 
