@@ -143,7 +143,7 @@
 
     if (copyHashtagsBtn) {
       copyHashtagsBtn.addEventListener('click', () => {
-        const text = $('hashtags-copy-box')?.innerText || '#historias #curiosidades #misterios #fatosreais';
+        const text = $('hashtags-copy-box')?.innerText || '#pamelamachado35 #historias #curiosidades #misterios #fatosreais';
         navigator.clipboard.writeText(text).then(() => {
           showToast('Hashtags copiadas para a área de transferência!');
         }).catch(() => {
